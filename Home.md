@@ -1,3 +1,3 @@
-## Welcome to the Visor wiki!
+**Welcome to the Visor wiki!**
 
 * [Log Formats]()
