@@ -1,3 +1,3 @@
 **Welcome to the Visor wiki!**
 
-* [Log Formats]()
+* [Log Formats](https://github.com/xuwenyihust/Visor/wiki/Log-Formats)
