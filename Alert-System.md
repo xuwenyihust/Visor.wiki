@@ -1,1 +1,1 @@
-Check [Visor's GitBook document]() to see the alert system details.
+Check [Visor's GitBook document](https://www.gitbook.com/book/xuwenyihust/visor-real-time-log-monitor/edit#/edit/master/Alert System & Summary Report/README.md?_k=s0rpel) to see the alert system details.
