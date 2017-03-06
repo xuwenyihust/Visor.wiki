@@ -1,0 +1,1 @@
+Check [Visor's GitBook document]() to see the details of the summary report.
